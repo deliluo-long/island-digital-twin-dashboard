@@ -4,7 +4,7 @@
 
 基于真实海岛实景 3D Tiles 构建的 Vue 3 大屏：**CesiumJS 负责真实地球、WGS84 3DTiles 与点云，Three.js 负责 ENU 标绘光柱、扫描环与粒子，ECharts 负责业务图表**。工程结构、组件拆分与深色科技大屏语言参考 [hawk86104/three-vue-tres](https://github.com/hawk86104/three-vue-tres)（TvT.js），并用更轻量的 Vite 工程承载；没有带入它庞大的 Fes 业务插件集。
 
-当前状态：**可一键本地运行、真实模型已落位、本地 `.env.local` 已按用户要求写入天地图 key 并默认启用影像/注记**。能力基线验收 42/42 通过；启用天地图后的专项验证 200 个瓦片响应全部 200。三维地球周围的业务数据、告警与点位属性全部标注为「示例数据，待接后端」。
+当前状态：**可一键本地运行、真实模型已落位、本地 `.env.local` 已按用户要求写入天地图 key 并默认启用影像/注记**。能力基线验收 42/42 通过；启用天地图后的专项验证 201 个瓦片响应全部 200。三维地球周围的业务数据、告警与点位属性全部标注为「示例数据，待接后端」。
 
 ## 一、立即运行
 
@@ -60,7 +60,7 @@ ISLAND_TILES_ROOT=D:\your-space\colmap_land
 - 用户提供的天地图 key 已写入 `E:\Mobile Work Project\island_digital_twin\.env.local` 的 `VITE_TIANDITU_KEY`。Vite 在 dev/build 时把它直接注入前端 bundle，效果等同于写进前端代码；
 - `.env.local` 已被 [`.gitignore`](./.gitignore) 忽略，key 未写入源码、README、验收文档或 `.env.example`，不会随 Git 提交；
 - 当前启动后默认开启 `img_w` 影像 + `cia_w` 注记两层（`Cesium.UrlTemplateImageryProvider`），中央工具栏「天地图」按钮为按下状态；
-- 为适配天地图浏览器 key 的并发限制，设置 `RequestScheduler.maximumRequestsPerServer = 3`、`maximumLevel = 17`。实测 200 个天地图瓦片响应全部 HTTP 200（`img_w` 101 + `cia_w` 99），无 429、无控制台错误、无失败请求；
+- 为适配天地图浏览器 key 的并发限制，设置 `RequestScheduler.maximumRequestsPerServer = 3`、`maximumLevel = 17`。实测 201 个天地图瓦片响应全部 HTTP 200（`img_w` 102 + `cia_w` 99），无 429、无控制台错误、无失败请求；
 - 启用后的 1920×1080 实际截图：[11-tianditu-enabled-1920.png](./docs/screenshots/11-tianditu-enabled-1920.png)，专项证据：[tianditu-validation.json](./docs/tianditu-validation.json)。
 
 `README` 与 `.env.example` 仍仅保留占位符，不包含真实 key。一个重要说明：用户已明确要求把 key 直接写入本地前端代码，因此旧的“只留占位符”约束由本次用户指令覆盖；真实 key 只存在本机 `.env.local`，不要把 `.env.local` 提交或发给他人。
@@ -163,7 +163,7 @@ ISLAND_TILES_ROOT=D:\your-space\colmap_land
 - 占位符模式控制台 **0 error / 0 warning / 0 pageerror**；网络请求仅 `127.0.0.1`；本轮无失败或中止请求。
 - 生产构建成功，`npm run preview` 下页面加载与模型显示正常。
 
-**启用天地图 key 后的专项复测（2026-12-26）**：`img_w` + `cia_w` 两层开启（`imagery=true`、grid 隐藏）；天地图 200 个响应全部 200（`img_w` 101 / `cia_w` 99），0 个 429，0 console error/warning，0 failed request，实际影像与注记完整可见，截图 11；详见 [`docs/tianditu-validation.json`](./docs/tianditu-validation.json)。
+**启用天地图 key 后的专项复测（2026-12-26）**：`img_w` + `cia_w` 两层开启（`imagery=true`、grid 隐藏）；天地图 201 个响应全部 200（`img_w` 102 / `cia_w` 99），0 个 429，0 console error/warning，0 failed request，实际影像与注记完整可见，截图 11；详见 [`docs/tianditu-validation.json`](./docs/tianditu-validation.json)。
 
 完整规格与截图对照见 [`docs/acceptance.md`](./docs/acceptance.md)。
 
@@ -202,7 +202,7 @@ island_digital_twin/
 - 未安装/未改动原始 `colmap_land` 数据；前端只读挂载，服务运行在本地 127.0.0.1。
 - `3dtiles_las` 原版因 batch table 顶点属性超限未使用（保留为备用）；选择 `3dtiles_las_nan` 未更改任何数据语义，点数实测相同。 
 - 3D Tiles 原始模型只有 root transform 指定真实位置，不新增二次地理偏移；DEM 是模型自身实景几何，不做 ION 地形。
-- 本地 `.env.local` 当前已按用户要求写入天地图 key 并默认显示影像/注记；已在 Chrome 实际验证 200 个天地图响应全 200、0 控制台错误。key 不进入源码/文档/Git。`.env.example` 仍为占位符，新环境无 key 时自动走暗色经纬网降级。
+- 本地 `.env.local` 当前已按用户要求写入天地图 key 并默认显示影像/注记；已在 Chrome 实际验证 201 个天地图响应全 200、0 控制台错误。key 不进入源码/文档/Git。`.env.example` 仍为占位符，新环境无 key 时自动走暗色经纬网降级。
 - 业务指标、告警、访问量、高程分布均为示例数据，不是实测业务/统计；真实几何统计来自本地数据解析，已在 UI 与源码注释区分。
 - 项目代号“澜屿”不是岛屿法定名称；未使用或标注任何军事、涉密或未公开敏感坐标。
 - 工程只借鉴 TvT.js 的 Vue3+Three 项目组织与视觉范式，未复制其 296MB 插件/资产；其许可证为 Apache-2.0 并附 README 声明，若后续再复制其代码请遵循其署名与许可要求。

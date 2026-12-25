@@ -30,7 +30,7 @@ const facilityOption = computed(() => ({
   series: [
     {
       type: 'pie',
-      radius: ['56%', '82%'],
+      radius: ['62%', '88%'],
       center: ['50%', '50%'],
       startAngle: 108,
       avoidLabelOverlap: true,
