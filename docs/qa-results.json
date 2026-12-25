@@ -1,0 +1,294 @@
+{
+  "url": "http://127.0.0.1:5174/",
+  "timestamp": "2026-12-26 01:22:22",
+  "duration_sec": 97.7,
+  "passed": 42,
+  "failed": 0,
+  "results": [
+    {
+      "name": "实景模型加载完成且默认显示",
+      "pass": true,
+      "detail": "{'ready': True, 'show': {'model': True, 'points': False, 'imagery': False, 'overlay': True}, 'activePreset': 'overview', 'compareLeft': 0, 'cruiseActive': False, 'hour': 14, 'hasModelTileset': True, 'hasPointTileset': False, 'hasCompareViewer': False, 'tileCount': 45}"
+    },
+    {
+      "name": "首屏 loading 已消失",
+      "pass": true,
+      "detail": "loading veil absent"
+    },
+    {
+      "name": "7 个示例标绘已挂载",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "name": "首屏仅加载 LOD-2 粗粒度瓦片",
+      "pass": true,
+      "detail": "{'total_b3dm': 15, 'by_lod': {'LOD-2': 15}}"
+    },
+    {
+      "name": "Cesium / Three 投影误差 < 0.01px",
+      "pass": true,
+      "detail": "max=0.00002956px, samples=7"
+    },
+    {
+      "name": "所有示例点均有实测地形高程",
+      "pass": true,
+      "detail": "{'tide': {'sampleHeight': 2.3878554158779504, 'fallback': False, 'surfaceZ': 2.3878554158779504}, 'ecology': {'sampleHeight': 26.21857147446318, 'fallback': False, 'surfaceZ': 26.21857147446318}, 'wind': {'sampleHeight': 9.876252322502628, 'fallback': False, 'surfaceZ': 9.876252322502628}, 'lighthouse': {'sampleHeight': 16.96497385641064, 'fallback': False, 'surfaceZ': 16.96497385641064}, 'view': {'sampleHeight': 49.288709325721726, 'fallback': False, 'surfaceZ': 49.288709325721726}, 'station': "
+    },
+    {
+      "name": "左侧三块面板与右侧三块面板均可见",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "四张初始 ECharts 视图均有画布",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "点击三维标绘弹出信息卡",
+      "pass": true,
+      "detail": "TIDE-01\n在线\n\n监测点 / SAMPLE POINT\n\n潮汐观测站\n示例标绘\n实时潮位\n2.36 m\n\n近岸潮位与波高连续采样点，10 分钟窗口内潮位上升 0.32 m。\n\n采样周期\n5 mi"
+    },
+    {
+      "name": "信息卡可关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "环境监测可切换到潮汐曲线",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "环境监测可切换到温湿度曲线",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "访问量可切换到 24 小时",
+      "pass": true,
+      "detail": "海岛访问量与承载量24 小时折线图"
+    },
+    {
+      "name": "未配置 key 的天地图开关给出降级提示",
+      "pass": true,
+      "detail": "天地图 key 尚未配置：当前使用本地生成的暗色海洋基底，绝无境外瓦片。请在 .env.local 配置 VITE_TIANDITU_KEY 后重启。"
+    },
+    {
+      "name": "无 key 时不发天地图请求",
+      "pass": true,
+      "detail": "['127.0.0.1']"
+    },
+    {
+      "name": "无 key 时影像层保持关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "四个视角预设均切换成功",
+      "pass": true,
+      "detail": "{'top': {'active': 'top', 'heading': 6.283185307166811, 'pitch': -1.5446191748280036, 'position': [-2449043.2169177886, 5365064.81635145, 2422561.217690299]}, 'low': {'active': 'low', 'heading': 5.724702003735448, 'pitch': -0.17463416438045853, 'position': [-2449195.670937132, 5364577.4759628335, 2421834.4556179577]}, 'coast': {'active': 'coast', 'heading': 1.3613131814961736, 'pitch': -0.261907316049814, 'position': [-2448235.98902795, 5364918.574810434, 2422233.675276597]}, 'overview': {'activ"
+    },
+    {
+      "name": "俯视接近垂直",
+      "pass": true,
+      "detail": "-1.5446191748280036"
+    },
+    {
+      "name": "低空与海岸线为低俯角",
+      "pass": true,
+      "detail": "{'top': {'active': 'top', 'heading': 6.283185307166811, 'pitch': -1.5446191748280036, 'position': [-2449043.2169177886, 5365064.81635145, 2422561.217690299]}, 'low': {'active': 'low', 'heading': 5.724702003735448, 'pitch': -0.17463416438045853, 'position': [-2449195.670937132, 5364577.4759628335, 2421834.4556179577]}, 'coast': {'active': 'coast', 'heading': 1.3613131814961736, 'pitch': -0.261907316049814, 'position': [-2448235.98902795, 5364918.574810434, 2422233.675276597]}, 'overview': {'activ"
+    },
+    {
+      "name": "自动巡航已启动",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "自动巡航相机正在运动",
+      "pass": true,
+      "detail": "heading delta=0.085 rad"
+    },
+    {
+      "name": "手动滚轮可打断巡航",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "激光点云图层可打开并加载完成",
+      "pass": true,
+      "detail": "{'ready': True, 'show': {'model': True, 'points': True, 'imagery': False, 'overlay': True}, 'activePreset': 'overview', 'compareLeft': 0, 'cruiseActive': False, 'hour': 14, 'hasModelTileset': True, 'hasPointTileset': True, 'hasCompareViewer': False, 'tileCount': 45}"
+    },
+    {
+      "name": "实景模型可独立关闭以查看纯点云",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "关闭后实景模型可重新打开",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "激光点云图层可关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "卷帘对比可用并已创建第二视图",
+      "pass": true,
+      "detail": "{'ready': True, 'show': {'model': True, 'points': False, 'imagery': False, 'overlay': True}, 'activePreset': 'overview', 'compareLeft': 50, 'cruiseActive': False, 'hour': 14, 'hasModelTileset': True, 'hasPointTileset': True, 'hasCompareViewer': True, 'tileCount': 45}"
+    },
+    {
+      "name": "卷帘分隔线可拖动",
+      "pass": true,
+      "detail": "compareLeft=57.81"
+    },
+    {
+      "name": "卷帘对比可关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "点击告警联动标绘卡片",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "告警近景后再次点击当前选中的全景可复位镜头",
+      "pass": true,
+      "detail": "restore_delta=0.00m, alert_to_overview_distance=445m"
+    },
+    {
+      "name": "底部时间轴可切到夜间光照",
+      "pass": true,
+      "detail": "22"
+    },
+    {
+      "name": "底部时间轴可恢复日间光照",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "左右面板均可折叠",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "左右面板均可展开",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2560×1440 无横向/纵向溢出",
+      "pass": true,
+      "detail": "{'sw': 2560, 'sh': 1440, 'iw': 2560, 'ih': 1440, 'w': 2560, 'h': 1440}"
+    },
+    {
+      "name": "2560×1440 相机投影仍精确",
+      "pass": true,
+      "detail": "3.9417188639654684e-05"
+    },
+    {
+      "name": "1440×900 无页面溢出",
+      "pass": true,
+      "detail": "{'sw': 1440, 'sh': 900, 'iw': 1440, 'ih': 900}"
+    },
+    {
+      "name": "未请求任何境外禁止底图",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "无控制台 error/warning/pageerror",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "无真实失败网络请求（忽略相机切换主动取消的旧瓦片请求）",
+      "pass": true,
+      "detail": "{'unexpected': [], 'expected_aborted_tiles': 0}"
+    },
+    {
+      "name": "所有 3D Tiles 请求均返回 200",
+      "pass": true,
+      "detail": "2322 tile responses"
+    }
+  ],
+  "alignment_1920": {
+    "width": 1920,
+    "height": 1080,
+    "maxDeltaPx": 2.956292392271805e-05,
+    "avgDeltaPx": 2.494165209511317e-05,
+    "modelCenterEnu": [
+      335.98835232667625,
+      12.333572173025459,
+      -1.4405410224571824
+    ],
+    "modelRadius": 297.06285634019787
+  },
+  "alignment_2560": {
+    "width": 2560,
+    "height": 1440,
+    "maxDeltaPx": 3.9417188639654684e-05,
+    "avgDeltaPx": 3.325386721467253e-05
+  },
+  "initial_load": {
+    "b3dm_count": 15,
+    "by_lod": {
+      "LOD-2": 15
+    }
+  },
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ],
+    "tile_responses": 2322,
+    "failed": [],
+    "expected_aborted_tile_requests": 0,
+    "console": []
+  },
+  "preset_check": {
+    "top": {
+      "active": "top",
+      "heading": 6.283185307166811,
+      "pitch": -1.5446191748280036,
+      "position": [
+        -2449043.2169177886,
+        5365064.81635145,
+        2422561.217690299
+      ]
+    },
+    "low": {
+      "active": "low",
+      "heading": 5.724702003735448,
+      "pitch": -0.17463416438045853,
+      "position": [
+        -2449195.670937132,
+        5364577.4759628335,
+        2421834.4556179577
+      ]
+    },
+    "coast": {
+      "active": "coast",
+      "heading": 1.3613131814961736,
+      "pitch": -0.261907316049814,
+      "position": [
+        -2448235.98902795,
+        5364918.574810434,
+        2422233.675276597
+      ]
+    },
+    "overview": {
+      "active": "overview",
+      "heading": 0.4886687280630806,
+      "pitch": -0.5935338789953923,
+      "position": [
+        -2448733.4228549465,
+        5365263.2017317,
+        2421862.463014799
+      ]
+    }
+  }
+}

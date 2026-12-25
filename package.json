@@ -1,0 +1,27 @@
+{
+  "name": "island-digital-twin-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "澜屿 · 海岛实景三维数字孪生智能大屏（Vue 3 + CesiumJS + Three.js + ECharts）",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "cesium": "1.120.0",
+    "echarts": "6.1.0",
+    "lucide-vue-next": "^0.468.0",
+    "three": "0.180.0",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vite": "^5.4.0",
+    "vite-plugin-static-copy": "^2.3.1"
+  },
+  "overrides": {
+    "@zip.js/zip.js": "2.7.62"
+  }
+}

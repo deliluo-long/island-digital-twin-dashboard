@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-26T01:22:42+08:00",
+  "mode": "Chrome Headless 159 / AMD Radeon 780M / 1920x1080",
+  "key_location": ".env.local (gitignored); Vite injects it into the frontend bundle",
+  "key_value_in_document": false,
+  "layer_state": {
+    "imagery": true,
+    "imagery_layers": 2,
+    "imagery_layers_shown": [true, true],
+    "fallback_grid_shown": false,
+    "layers": ["img_w", "cia_w"]
+  },
+  "loading": {
+    "maximum_requests_per_server": 3,
+    "maximum_level": 17,
+    "wait_after_ready_ms": 15000
+  },
+  "responses": {
+    "total": 200,
+    "status_counts": {
+      "200:img_w": 101,
+      "200:cia_w": 99
+    },
+    "non_200": 0,
+    "content_types": ["image/jpg", "image/png"]
+  },
+  "console_error_warning_pageerror": [],
+  "failed_requests": [],
+  "screenshot": "docs/screenshots/11-tianditu-enabled-1920.png",
+  "notes": "Before concurrency tuning, 311 responses contained 37 HTTP 429 errors. After setting RequestScheduler.maximumRequestsPerServer=3 and maximumLevel=17, all 205 observed responses were HTTP 200 with no console issues."
+}
